@@ -114,7 +114,8 @@ The notebooks provide code examples for discovering the key stages of a RAG work
 
 - [loading and exploring the dataset](./notebooks/1_load_dataset.ipynb);
 - [computing embeddings](./notebooks/2_embeddings.ipynb);
-- [creating and querying a vector database](./notebooks/3_vector_db.ipynb);
+- [creating and querying a vector database](./notebooks/3_vector_db.ipynb) - 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ludovicmoncla/GI-5-S1-EC-DSC_RAG/blob/main/notebooks/3_vector_db.ipynb) ;
 - [building an evaluation set and computing RAG metrics](./notebooks/4_evaluation.ipynb); and
 - generating answers with either [LM Studio](./notebooks/5_generation_llm_lmstudio.ipynb) or [Gemini and Gemma](./notebooks/5_generation_llm_gemini.ipynb).
 
