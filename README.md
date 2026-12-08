@@ -77,9 +77,20 @@ The project follows an incremental progression across the three sessions. Each s
 
 **Expected outcome:** given a question, the system returns relevant maintenance records together with enough metadata to identify their origin. The group also has a first validated set of evaluation questions and relevant source IDs.
 
-### Session 2 — Complete the RAG pipeline
 
-Detailed objectives and instructions will be published at the beginning of Session 2.
+### Session 2 — Complete and improve the RAG pipeline
+
+**Objective:** connect the retriever to an LLM and produce answers grounded in the retrieved maintenance records.
+
+1. Select an LLM access method and verify the connection to the corresponding API.
+2. Design a prompt that clearly separates the user question, retrieved context, and answer instructions.
+3. Implement the complete pipeline: question → retrieval → prompt construction → generated answer.
+4. Add source attribution to the generated answers.
+5. Run the Session 6 experiments on top-K retrieval, prompt engineering, and source attribution (Section 5.2).
+6. Select a provisional best configuration to use as the baseline for the final evaluation.
+
+**Expected outcome:** the end-to-end system generates a grounded answer and identifies the maintenance records used as evidence.
+
 
 ### Session 3 — Evaluate the RAG system
 
@@ -232,7 +243,25 @@ The experiments follow the same three-session progression as the implementation.
     - Test text normalization, stop-word removal, and other justified preprocessing choices.
     - Analyze which preprocessing choices improve retrieval and retain the best configuration for Session 2.
 
-### 7.2. Session 2 — TBA
+
+
+### 7.2. Session 2 — End-to-end RAG experiments
+
+4. **Top-K retrieval**
+    - Compare values such as K = 1, 3, 5, and 10.
+    - Measure how K affects context relevance, answer quality, latency, and prompt length.
+    - Determine whether additional documents provide useful evidence or introduce noise.
+
+5. **Prompt engineering**
+    - Compare prompt templates that frame the retrieved documents, question, citation format, and fallback behavior differently.
+    - Evaluate answer accuracy, coherence, and faithfulness to the retrieved context.
+    - Select the most effective prompt structure for the final evaluation.
+
+6. **Source attribution**
+    - Make each generated answer traceable to the retrieved maintenance records.
+    - Check whether the cited sources actually support the claims in the answer.
+    - Discuss how verifiable attribution could affect user trust in the system.
+
 
 ### 7.3. Session 3 — TBA
 
